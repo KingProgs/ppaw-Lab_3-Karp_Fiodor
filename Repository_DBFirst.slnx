@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/NivelAccesDate_DBFirst/">
+    <Project Path="../NivelAccesDate_DBFirst/NivelAccesDate_DBFirst.csproj" Id="c51b6a43-c063-4254-84a8-fe7c087fa878" />
+  </Folder>
+  <Folder Name="/Repository_DBFirst/">
+    <Project Path="Repository_DBFirst.csproj" Id="21cc7358-0dd1-4039-89c6-6730398a9180" />
+  </Folder>
+  <Folder Name="/TestORM_SchemaFirst/">
+    <Project Path="../TestORM_SchemaFirst/TestORM_SchemaFirst.csproj" Id="f5c741fd-b395-4f0f-97a4-9476d6f58d02" />
+  </Folder>
+</Solution>
